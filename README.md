@@ -25,10 +25,6 @@ Kayıtların telefonunda durur. Hesap açman gerekmez, banka şifren istenmez.
 
 Uygulama yayına hazırlanıyor, henüz App Store'da değil.
 
-## Bu depoda ne var?
-
-Yalnız uygulamanın web sayfaları. Uygulamanın kaynak kodu burada değil.
-
 Soru ve öneriler için [destek sayfasına](https://voxyfy.github.io/ayvilo/support.html) bakabilirsin.
 
 ## English
@@ -37,6 +33,6 @@ Ayvilo is an iPhone app that shows what you will have left until payday, after y
 
 Your records stay on your iPhone. No account and no bank password.
 
-The app is being prepared for release and is not on the App Store yet. This repository contains only its web pages, not the source code.
+The app is being prepared for release and is not on the App Store yet.
 
 © 2026 Batuhan Haymana · Voxyfy
